@@ -1,0 +1,153 @@
+SOJASCHELLE – Asset-Credits
+
+Figuren: zusammengesetzt mit Ebenen aus dem Universal LPC Spritesheet Character Generator
+(https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator).
+Lizenzen je Ebene unten (CC-BY-SA 3.0 / GPL 3.0 / OGA-BY 3.0 u.a.). Die zusammengesetzten
+Figuren-Sheets in assets/*.png stehen daher ebenfalls unter CC-BY-SA 3.0 bzw. GPL 3.0.
+
+- beards_5oclock_shadow: beards/beard/5oclock_shadow — Autoren: JaidynReiman, Thane Brimhall (pennomi), laetissima — Lizenzen: CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/lpc-base-character-expressions
+- beards_beard: beards/beard/basic — Autoren: JaidynReiman, Carlo Enrico Victoria (Nemisys) — Lizenzen: CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/lpc-white-beard
+- beards_trimmed: beards/beard/trimmed — Autoren: ElizaWy — Lizenzen: OGA-BY 3.0
+    https://github.com/ElizaWy/LPC/tree/main/Characters/Hair
+    https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- body: body/bodies/male — Autoren: bluecarrot16, JaidynReiman, Benjamin K. Smith (BenCreating), Evert, Eliza Wyatt (ElizaWy), TheraHedwig, MuffinElZangano, Durrani, Johannes Sjölund (wulax), Stephen Challener (Redshrike) — Lizenzen: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+    https://opengameart.org/content/lpc-male-jumping-animation-by-durrani
+- body: body/bodies/female — Autoren: Benjamin K. Smith (BenCreating), bluecarrot16, TheraHedwig, Evert, MuffinElZangano, Durrani, Pierre Vigier (pvigier), ElizaWy, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike) — Lizenzen: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+    https://opengameart.org/content/lpc-ladies
+- body: body/bodies/muscular — Autoren: bluecarrot16, JaidynReiman, Evert, TheraHedwig, MuffinElZangano, Durrani, Sander Frenken (castelonia), Benjamin K. Smith (BenCreating), Eliza Wyatt (ElizaWy), dalonedrau, Stephen Challener (Redshrike) — Lizenzen: CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-barbarian-sprite-base
+    https://opengameart.org/content/lpc-muscular-swing-animation
+- body: body/bodies/teen — Autoren: bluecarrot16, Evert, TheraHedwig, Benjamin K. Smith (BenCreating), MuffinElZangano, Durrani, Pierre Vigier (pvigier), Eliza Wyatt (ElizaWy), Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike) — Lizenzen: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+    https://opengameart.org/content/lpc-ladies
+- body: body/bodies/pregnant — Autoren: bluecarrot16, JaidynReiman, Evert, TheraHedwig, MuffinElZangano, Durrani, Benjamin K. Smith (BenCreating), Pierre Vigier (pvigier), Eliza Wyatt (ElizaWy), Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike) — Lizenzen: CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+    https://opengameart.org/content/lpc-ladies
+- body: body/bodies/child — Autoren: bluecarrot16, Benjamin K. Smith (BenCreating), ElizaWy, MuffinElZangano, Durrani, Nila122, kheftel, Stephen Challener (Redshrike) — Lizenzen: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-child-standing-template
+    https://opengameart.org/content/lpc-children-walk-animation
+- feet_shoes_basic: feet/shoes — Autoren: JaidynReiman, bluecarrot16, Johannes Sjölund (wulax) — Lizenzen: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+    http://opengameart.org/content/lpc-clothing-updates
+    https://opengameart.org/content/lpc-expanded-socks-shoes
+- feet_shoes_basic: feet/shoes/basic/thin — Autoren: JaidynReiman, Joe White, Johannes Sjölund (wulax) — Lizenzen: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+    http://opengameart.org/content/lpc-clothing-updates
+    https://opengameart.org/content/lpc-expanded-socks-shoes
+- hair_bangs_bun: hair/bangs_bun — Autoren: ElizaWy, bluecarrot16 — Lizenzen: CC0
+    https://opengameart.org/content/lpc-hair
+    https://github.com/ElizaWy/LPC/blob/main/Characters/Hair
+    https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- hair_buzzcut: hair/buzzcut — Autoren: ElizaWy — Lizenzen: OGA-BY 3.0
+    https://opengameart.org/content/lpc-hair
+- hair_long: hair/long — Autoren: JaidynReiman, Manuel Riecke (MrBeast) — Lizenzen: CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-expanded-hair
+- hair_messy: hair/messy — Autoren: Nila122 — Lizenzen: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/lpc-clothes-for-children
+- hair_messy1: hair/messy1 — Autoren: JaidynReiman, Manuel Riecke (MrBeast) — Lizenzen: CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-expanded-hair
+- hair_parted: hair/parted — Autoren: JaidynReiman, Joe White, Manuel Riecke (MrBeast) — Lizenzen: CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24
+    https://opengameart.org/content/lpc-expanded-hair
+- hair_swoop: hair/swoop — Autoren: JaidynReiman, Manuel Riecke (MrBeast) — Lizenzen: CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-expanded-hair
+- hat_cap_leather: hat/cloth/leather_cap — Autoren: Johannes Sjölund (wulax), Matthew Krohn (Makrohn), JaidynReiman — Lizenzen: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+    https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- hat_magic_wizard: hat/magic/wizard — Autoren: Michael Whitlock (bigbeargames), Tuomo Untinen (reemax), JaidynReiman — Lizenzen: CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+    https://opengameart.org/content/lpc-items-and-game-effects
+    https://opengameart.org/content/lpc-pointed-hats
+    https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+- heads_human_female: head/heads/human/female — Autoren: bluecarrot16, Benjamin K. Smith (BenCreating), Stephen Challener (Redshrike) — Lizenzen: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/
+    https://opengameart.org/content/lpc-character-bases
+- heads_human_male: head/heads/human/male — Autoren: bluecarrot16, Benjamin K. Smith (BenCreating), Stephen Challener (Redshrike) — Lizenzen: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-character-bases
+- heads_human_male_elderly: head/heads/human/male_elderly — Autoren: Benjamin K. Smith (BenCreating), Eliza Wyatt (ElizaWy), Stephen Challener (Redshrike) — Lizenzen: OGA-BY 3.0, CC-BY 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-revised-elders
+    https://opengameart.org/content/lpc-character-bases
+- heads_human_male_gaunt: head/heads/human/male_gaunt — Autoren: Stephen Challener (Redshrike), bluecarrot16 — Lizenzen: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-folk
+- heads_human_male_plump: head/heads/human/male_plump — Autoren: Stephen Challener (Redshrike), ?? — Lizenzen: CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-folk
+- legs_pants: legs/pants/male — Autoren: bluecarrot16, JaidynReiman, ElizaWy, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike) — Lizenzen: OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+    https://opengameart.org/content/lpc-expanded-pants
+- legs_pants: legs/pants/thin — Autoren: bluecarrot16, JaidynReiman, ElizaWy, Joe White, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike) — Lizenzen: OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+    http://opengameart.org/content/lpc-clothing-updates
+- neck_necklace_beaded_small: neck/necklace/beaded_small — Autoren: bluecarrot16, JaidynReiman — Lizenzen: CC0
+    https://opengameart.org/content/lpc-jewelry
+- neck_necktie: neck/tie/necktie — Autoren: JaidynReiman, bluecarrot16, Thane Brimhall (pennomi), laetissima, Makrohn — Lizenzen: CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/lpc-2-characters
+    https://opengameart.org/content/lpc-gentleman
+- tool_hoe: tools/hoe — Autoren: bluecarrot16, JaidynReiman, Pierre Vigier (pvigier), Johannes Sjölund (wulax), Inboxninja — Lizenzen: CC-BY-SA 3.0
+    https://opengameart.org/content/lpc-hand-tools
+- tool_shovel: tools/shovel — Autoren: bluecarrot16, JaidynReiman, Pierre Vigier (pvigier), Johannes Sjölund (wulax), Inboxninja — Lizenzen: CC-BY-SA 3.0
+    https://opengameart.org/content/lpc-hand-tools
+- torso_clothes_blouse_longsleeve: torso/clothes/blouse_longsleeve — Autoren: bluecarrot16, ElizaWy, Lanea Zimmerman (Sharm) — Lizenzen: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-7-womens-shirts
+- torso_clothes_longsleeve: torso/clothes/longsleeve/longsleeve/male — Autoren: JaidynReiman, Johannes Sjölund (wulax) — Lizenzen: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+    http://opengameart.org/content/lpc-clothing-updates
+    https://opengameart.org/content/lpc-revised-character-basics
+- torso_clothes_longsleeve: torso/clothes/longsleeve/longsleeve/female — Autoren: bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike) — Lizenzen: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-7-womens-shirts
+    http://opengameart.org/content/lpc-clothing-updates
+- torso_clothes_longsleeve: torso/clothes/longsleeve/longsleeve/teen — Autoren: bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike), Johannes Sjölund (wulax) — Lizenzen: OGA-BY 3.0, GPL 3.0
+    https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+    https://opengameart.org/content/lpc-teen-unisex-base-clothes
+    http://opengameart.org/content/lpc-clothing-updates
+- torso_clothes_longsleeve: torso/clothes/longsleeve/longsleeve/pregnant — Autoren: bluecarrot16, ElizaWy, Stephen Challener (Redshrike), Johannes Sjölund (wulax) — Lizenzen: CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/lpc-7-womens-shirts
+    http://opengameart.org/content/lpc-clothing-updates
+    https://opengameart.org/content/lpc-revised-character-basics
+- torso_clothes_longsleeve2: torso/clothes/longsleeve/longsleeve2 — Autoren: ElizaWy, JaidynReiman, Stephen Challener (Redshrike), Johannes Sjölund (wulax) — Lizenzen: OGA-BY 3.0
+    https://opengameart.org/content/lpc-revised-character-basics
+    https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing
+    https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- torso_clothes_longsleeve2_cardigan: torso/clothes/longsleeve/longsleeve2_cardigan — Autoren: ElizaWy, JaidynReiman, Stephen Challener (Redshrike), Johannes Sjölund (wulax) — Lizenzen: OGA-BY 3.0
+    http://opengameart.org/content/lpc-revised-character-basics
+    https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing
+    https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- torso_clothes_longsleeve_formal: torso/clothes/longsleeve/formal — Autoren: bluecarrot16, Thane Brimhall (pennomi), laetissima, Stephen Challener (Redshrike), Johannes Sjölund (wulax) — Lizenzen: CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+    https://opengameart.org/content/lpc-2-characters
+    https://opengameart.org/content/lpc-gentleman
+- torso_clothes_tshirt: torso/clothes/shortsleeve/tshirt — Autoren: ElizaWy, JaidynReiman, Stephen Challener (Redshrike), Johannes Sjölund (wulax) — Lizenzen: OGA-BY 3.0
+    https://opengameart.org/content/lpc-revised-character-basics
+    https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing
+    https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+- torso_jacket_collared: torso/jacket/collared — Autoren: bluecarrot16 — Lizenzen: CC-BY-SA 3.0, GPL 3.0
+    https://opengameart.org/content/lpc-gentleman
+    https://opengameart.org/content/lpc-pirates
+
+Kulissen/Boden: zusammengesetzt aus LPC-Tilesets (Exterior Tiles, Terrain and Outside, conifers)
+aus https://github.com/DrJamgo/love2d-lpc-tiles (GPL-3.0 / CC-BY-SA, Originale: Liberated Pixel Cup,
+OpenGameArt.org; siehe Attributions/ und CREDITS-*.txt im Repository).
+
+Porsche: 'Pixel Vehicle Pack' von Kenney (www.kenney.nl), CC0 1.0.
+
+Code, Musik, Soundeffekte, Pixel-Schrift und Projektile: für dieses Spiel erstellt.
